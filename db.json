@@ -1,0 +1,24 @@
+{
+"products": [
+{"id":1,"name":"Bee-eater, white-fronted","category":"Orange"},
+{"id":2,"name":"Robin, white-throated","category":"Purple"},
+{"id":3,"name":"Gecko, ring-tailed","category":"Teal"},
+{"id":4,"name":"Galah","category":"Yellow"},
+{"id":5,"name":"Indian leopard","category":"Fuscia"},
+{"id":6,"name":"Langur, gray","category":"Violet"},
+{"id":7,"name":"Fairy penguin","category":"Indigo"},
+{"id":8,"name":"Malay squirrel (unidentified)","category":"Pink"},
+{"id":9,"name":"African fish eagle","category":"Aquamarine"},
+{"id":10,"name":"Pie, indian tree","category":"Turquoise"},
+{"id":11,"name":"Great kiskadee","category":"Crimson"},
+{"id":12,"name":"Yellow-billed hornbill","category":"Aquamarine"},
+{"id":13,"name":"Asian lion","category":"Red"},
+{"id":14,"name":"Mallard","category":"Fuscia"},
+{"id":15,"name":"Crane, blue","category":"Red"},
+{"id":16,"name":"Dog, black-tailed prairie","category":"Orange"},
+{"id":17,"name":"Lion, steller sea","category":"Purple"},
+{"id":18,"name":"Rat, desert kangaroo","category":"Aquamarine"},
+{"id":19,"name":"Cliffchat, mocking","category":"Mauv"},
+{"id":20,"name":"Three-banded plover","category":"Puce"}
+]
+}
